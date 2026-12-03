@@ -11,12 +11,12 @@
 
 <table>
 <tr>
-<td width="72" align="center"><a href="https://cryptopilot.se"><img src="cryptopilot.png" width="56" alt="CryptoPilot"></a></td>
-<td><a href="https://cryptopilot.se"><b>CryptoPilot</b></a><br>Crypto analytics brand: whale screener in Telegram, market signals, guides in 10 languages.</td>
+<td width="72" align="center"><a href="https://cryptopilot.ai/en/"><img src="cryptopilot.png" width="56" alt="CryptoPilot"></a></td>
+<td><a href="https://cryptopilot.ai/en/"><b>CryptoPilot</b></a><br>Crypto analytics brand: whale screener in Telegram, market signals, guides in 10 languages.</td>
 </tr>
 <tr>
-<td align="center"><a href="https://game.cryptopilot.se/?utm_source=github&utm_medium=profile"><img src="duel.png" width="56" alt="CryptoPilot Duel"></a></td>
-<td><a href="https://game.cryptopilot.se/?utm_source=github&utm_medium=profile"><b>CryptoPilot Duel</b></a><br>1v1 card duel — portfolio vs portfolio. Play in the browser or in Telegram; iOS &amp; Android coming.</td>
+<td align="center"><a href="https://game.cryptopilot.ai/?utm_source=github&utm_medium=profile"><img src="duel.png" width="56" alt="CryptoPilot Duel"></a></td>
+<td><a href="https://game.cryptopilot.ai/?utm_source=github&utm_medium=profile"><b>CryptoPilot Duel</b></a><br>1v1 card duel — portfolio vs portfolio. Play in the browser or in Telegram; iOS &amp; Android coming.</td>
 </tr>
 <tr>
 <td align="center"><img src="maxhistory.png" width="56" alt="Max History"></td>
@@ -44,6 +44,6 @@
 
 <p align="center">
   <a href="https://devpilot.studio">devpilot.studio</a> ·
-  <a href="https://cryptopilot.se">cryptopilot.se</a> ·
-  <a href="mailto:hello@cryptopilot.se">hello@cryptopilot.se</a>
+  <a href="https://cryptopilot.ai/en/">cryptopilot.ai</a> ·
+  <a href="mailto:hello@cryptopilot.ai">hello@cryptopilot.ai</a>
 </p>
